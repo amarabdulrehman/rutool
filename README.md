@@ -43,6 +43,13 @@ Version 1 evaluates free open models through Groq.
 An AI assistant drafted and checked almost all cases, and no native speaker has reviewed them yet, so
 some phrasing or expected answers may be wrong. Corrections are welcome: please open an issue.
 
+## How to cite
+
+A paper is in preparation. Until it is out, please cite the project page:
+
+> Amar Abdur Rehman. *RUTool: A Benchmark for AI Agents Acting on Roman Urdu and Hinglish Requests.*
+> https://github.com/amarabdulrehman/rutool
+
 ## License
 
 Code: MIT ([LICENSE](LICENSE)). The dataset will be released under CC BY 4.0.
